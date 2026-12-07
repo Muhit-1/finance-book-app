@@ -1,0 +1,11 @@
+# A signed-out phone shows only the sign-in screen.
+#   maestro test .maestro/sign-in-screen.yaml   (after clearing the app's data)
+appId: io.github.muhit1.financebooks
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Sign in"
+- assertVisible: "Email"
+- assertVisible: "Password"
+- tapOn: "New here? Create an account"
+- assertVisible: "Your name"

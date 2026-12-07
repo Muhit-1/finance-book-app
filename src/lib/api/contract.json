@@ -1,0 +1,312 @@
+{
+  "/": [
+    "GET"
+  ],
+  "/auth/login": [
+    "POST"
+  ],
+  "/auth/logout": [
+    "POST"
+  ],
+  "/auth/me": [
+    "GET"
+  ],
+  "/auth/mobile/login": [
+    "POST"
+  ],
+  "/auth/mobile/register": [
+    "POST"
+  ],
+  "/auth/refresh": [
+    "POST"
+  ],
+  "/auth/register": [
+    "POST"
+  ],
+  "/auth/sessions": [
+    "GET"
+  ],
+  "/auth/sessions/{id}": [
+    "DELETE"
+  ],
+  "/business-templates": [
+    "GET"
+  ],
+  "/business-templates/{key}/businesses": [
+    "POST"
+  ],
+  "/businesses": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/summaries": [
+    "GET"
+  ],
+  "/businesses/{businessId}/access-grants": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/access-grants/{id}": [
+    "DELETE",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/accounts": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/accounts/{accountId}/scan": [
+    "POST"
+  ],
+  "/businesses/{businessId}/accounts/{accountId}/transactions/batch/{importBatchId}": [
+    "DELETE"
+  ],
+  "/businesses/{businessId}/accounts/{accountId}/transactions/bulk": [
+    "POST"
+  ],
+  "/businesses/{businessId}/accounts/{id}": [
+    "DELETE",
+    "GET",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/audit": [
+    "GET"
+  ],
+  "/businesses/{businessId}/categories": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/categories/{id}": [
+    "DELETE",
+    "GET",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/changes": [
+    "GET"
+  ],
+  "/businesses/{businessId}/clients": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/clients/{id}": [
+    "DELETE",
+    "GET",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/copy": [
+    "POST"
+  ],
+  "/businesses/{businessId}/dashboard": [
+    "GET"
+  ],
+  "/businesses/{businessId}/export": [
+    "GET"
+  ],
+  "/businesses/{businessId}/fund-statement": [
+    "GET"
+  ],
+  "/businesses/{businessId}/home": [
+    "GET"
+  ],
+  "/businesses/{businessId}/import": [
+    "POST"
+  ],
+  "/businesses/{businessId}/import/{batchId}": [
+    "DELETE"
+  ],
+  "/businesses/{businessId}/invoices": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/invoices/next-number": [
+    "GET"
+  ],
+  "/businesses/{businessId}/invoices/{id}": [
+    "DELETE",
+    "GET",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/invoices/{id}/pdf": [
+    "GET"
+  ],
+  "/businesses/{businessId}/invoices/{id}/status": [
+    "PATCH"
+  ],
+  "/businesses/{businessId}/monthly": [
+    "GET"
+  ],
+  "/businesses/{businessId}/period-lock": [
+    "PATCH"
+  ],
+  "/businesses/{businessId}/posting-config": [
+    "GET",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/reports": [
+    "GET"
+  ],
+  "/businesses/{businessId}/reports/pdf": [
+    "GET"
+  ],
+  "/businesses/{businessId}/search": [
+    "GET"
+  ],
+  "/businesses/{businessId}/tables": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/from-template": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/order": [
+    "PATCH"
+  ],
+  "/businesses/{businessId}/tables/templates": [
+    "GET"
+  ],
+  "/businesses/{businessId}/tables/{tableId}": [
+    "DELETE",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/duplicate": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/fields": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/fields/{fieldId}": [
+    "DELETE",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/fields/{fieldId}/restore": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/formula-preview": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/restore": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rows": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rows/batch/{importBatchId}": [
+    "DELETE"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rows/bulk": [
+    "PATCH",
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rows/delete": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rows/{rowId}": [
+    "DELETE",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rows/{rowId}/restore": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rules": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rules/preview": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/rules/{ruleId}": [
+    "DELETE",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/summary": [
+    "GET"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/views": [
+    "POST"
+  ],
+  "/businesses/{businessId}/tables/{tableId}/views/{viewId}": [
+    "DELETE",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/transactions": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/transactions/balance": [
+    "GET"
+  ],
+  "/businesses/{businessId}/transactions/page": [
+    "GET"
+  ],
+  "/businesses/{businessId}/transactions/{id}": [
+    "DELETE",
+    "GET",
+    "PATCH"
+  ],
+  "/businesses/{businessId}/transactions/{id}/receipt": [
+    "GET",
+    "POST"
+  ],
+  "/businesses/{businessId}/trash": [
+    "GET"
+  ],
+  "/businesses/{id}": [
+    "DELETE",
+    "GET",
+    "PATCH"
+  ],
+  "/businesses/{id}/opened": [
+    "POST"
+  ],
+  "/dashboard": [
+    "GET"
+  ],
+  "/devices": [
+    "DELETE",
+    "GET",
+    "POST"
+  ],
+  "/devices/{id}": [
+    "PATCH"
+  ],
+  "/health": [
+    "GET"
+  ],
+  "/me": [
+    "DELETE"
+  ],
+  "/me/export": [
+    "GET"
+  ],
+  "/meta": [
+    "GET"
+  ],
+  "/reports": [
+    "GET"
+  ],
+  "/reports/pdf": [
+    "GET"
+  ],
+  "/shared-with-me": [
+    "GET"
+  ],
+  "/support/tickets": [
+    "GET",
+    "POST"
+  ],
+  "/support/tickets/{id}": [
+    "GET"
+  ],
+  "/support/tickets/{id}/close": [
+    "POST"
+  ],
+  "/support/tickets/{id}/messages": [
+    "POST"
+  ],
+  "/support/tickets/{id}/rating": [
+    "POST"
+  ],
+  "/support/unread": [
+    "GET"
+  ]
+}

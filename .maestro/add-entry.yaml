@@ -1,0 +1,15 @@
+# The daily flow on a phone that is already signed in: add a Cash book entry and see it in the list.
+# Sign in once by hand on the test phone or emulator before running it.
+appId: io.github.muhit1.financebooks
+---
+- launchApp
+- assertVisible: "Home"
+- tapOn: "Cash book"
+- tapOn: "Add entry"
+- tapOn: "Amount"
+- inputText: "123.45"
+- tapOn: "Description (optional)"
+- inputText: "Maestro test entry"
+- hideKeyboard
+- tapOn: "Save entry"
+- assertVisible: "Maestro test entry"

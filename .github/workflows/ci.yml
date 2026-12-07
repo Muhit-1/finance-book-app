@@ -1,0 +1,36 @@
+name: CI
+
+# Every push and pull request: types, lint, tests, and a real Android bundle (catches a missing native module or a
+# broken import that the type checker alone would not).
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test -- --ci
+      - name: Android bundle
+        run: npx expo export --platform android --output-dir dist-ci
+        env:
+          EXPO_PUBLIC_API_URL: https://api.example.invalid
+      # Size budget: the Android JavaScript bundle is about 6.5 MB; fail above 9 MB.
+      - name: Bundle size budget
+        run: |
+          size=$(find dist-ci -name '*.hbc' -printf '%s\n' | sort -n | tail -1)
+          echo "largest bundle: $size bytes"
+          test -n "$size" && test "$size" -le 9437184
